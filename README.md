@@ -9,17 +9,25 @@ To write a python program to find the rank of a matrix
 1. 	Hardware – PCs
 2. 	Anaconda – Python 3.7 Installation / Moodle-Code Runner
 ## Algorithm:
-Step 1:
-Import the numpy module to use the built-in functions for calculation
+Algorithm: Rank of a Matrix
 
-Step 2:
-Prepare the lists from each linear equations and assign in np.array()
+* Start.
 
-Step 3:
-Using the np.linalg.solve(), we can find the solutions.
+* Read the order of the matrix.
 
-Step 4:
-End the program
+* Read the matrix elements.
+
+* Convert the matrix into Row Echelon Form using elementary row operations.
+
+* Count the number of non-zero rows.
+
+* Assign the count as the rank of the matrix.
+
+* Display the rank.
+
+* Stop.
+  
+
 ## Program:
 <img width="1290" height="697" alt="Screenshot 2026-03-27 231907" src="https://github.com/user-attachments/assets/e3f093a8-d989-4664-9a54-5a4dbb07ce54" />
 
